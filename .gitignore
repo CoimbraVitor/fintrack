@@ -56,3 +56,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local AI agent tooling & session continuity logs
+CONTINUITY.md
+.agent/
+.agents/
+.claude/
+.codex/
+.impeccable/
+.DS_Store
